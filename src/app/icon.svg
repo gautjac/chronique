@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- Leather-bound frame -->
+  <rect x="2" y="2" width="28" height="28" rx="3" fill="#382723"/>
+  <rect x="3" y="3" width="26" height="26" rx="2.5" fill="none" stroke="#b8924a" stroke-width="1.5"/>
+  <!-- Hourglass — time -->
+  <g stroke="#e4cf9c" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <line x1="10" y1="8" x2="22" y2="8"/>
+    <line x1="10" y1="24" x2="22" y2="24"/>
+    <path d="M11 8 L11 11 Q11 13 16 16 Q21 13 21 11 L21 8"/>
+    <path d="M11 24 L11 21 Q11 19 16 16 Q21 19 21 21 L21 24"/>
+  </g>
+  <!-- Sand -->
+  <path d="M13 9.5 L19 9.5 Q19 11 16 13 Q13 11 13 9.5 Z" fill="#b8924a"/>
+  <path d="M14 22.5 Q16 18.5 18 22.5 Z" fill="#b8924a"/>
+  <!-- Falling grain -->
+  <circle cx="16" cy="16.5" r="0.7" fill="#e4cf9c"/>
+</svg>
